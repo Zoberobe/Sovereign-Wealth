@@ -1,0 +1,6 @@
+@SovereignWealth.API_HostAddress = http://localhost:5051
+
+GET {{SovereignWealth.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

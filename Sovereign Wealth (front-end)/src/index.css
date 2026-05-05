@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Fundo padrão para um design limpo utilizando variáveis nativas do v4 */
+@theme {
+  --color-bg-default: var(--color-gray-50);
+  --color-text-default: var(--color-gray-900);
+}
+
+body {
+  background-color: var(--color-bg-default);
+  color: var(--color-text-default);
+}

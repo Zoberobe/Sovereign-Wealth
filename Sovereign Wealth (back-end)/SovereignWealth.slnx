@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SovereignWealth.API/SovereignWealth.API.csproj" />
+  <Project Path="SovereignWealth.Application/SovereignWealth.Application.csproj" />
+  <Project Path="SovereignWealth.Domain/SovereignWealth.Domain.csproj" />
+  <Project Path="SovereignWealth.Infrastructure/SovereignWealth.Infrastructure.csproj" />
+</Solution>
